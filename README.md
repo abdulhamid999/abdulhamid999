@@ -72,6 +72,14 @@ I work on accessible interfaces, browser testing and build automation.
 | [Oppia](https://github.com/oppia/oppia/pulls?q=is%3Apr+is%3Amerged+author%3Aabdulhamid999) | 6 PRs migrating browser tests to Playwright | [Keyboard navigation](https://github.com/oppia/oppia/pull/28104) · [Lesson publishing](https://github.com/oppia/oppia/pull/28008) |
 | [FOSSASIA Eventyay](https://github.com/fossasia/eventyay) | 1 PR for localisation | [Contact form translation](https://github.com/fossasia/eventyay/pull/7547) |
 
+#### Recognition & Badges
+
+<p align="left">
+  <a href="https://cloud.layer5.io/user/a5b4ee7d-4d83-4635-8af4-5365156a2d01?tab=badges&badge=first-design" title="Layer5 Design Pioneer">
+    <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 Design Pioneer Badge" width="90" />
+  </a>
+</p>
+
 ### 📈 Contribution activity
 
 <p align="center">
