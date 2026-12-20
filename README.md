@@ -62,6 +62,16 @@
 
 ---
 
+### Open source contributions
+
+I work on accessible interfaces, browser testing and build automation.
+
+| Project | Merged work | Selected pull requests |
+| --- | --- | --- |
+| [FOSSASIA PSLab](https://github.com/fossasia/pslab-app/pulls?q=is%3Apr+is%3Amerged+author%3Aabdulhamid999) | 10 PRs covering accessibility and build automation | [Screen reader support for charts](https://github.com/fossasia/pslab-app/pull/3744) · [Flutter and Rust dependency checks](https://github.com/fossasia/pslab-app/pull/3750) |
+| [Oppia](https://github.com/oppia/oppia/pulls?q=is%3Apr+is%3Amerged+author%3Aabdulhamid999) | 6 PRs migrating browser tests to Playwright | [Keyboard navigation](https://github.com/oppia/oppia/pull/28104) · [Lesson publishing](https://github.com/oppia/oppia/pull/28008) |
+| [FOSSASIA Eventyay](https://github.com/fossasia/eventyay) | 1 PR for localisation | [Contact form translation](https://github.com/fossasia/eventyay/pull/7547) |
+
 ### 📈 Contribution activity
 
 <p align="center">
